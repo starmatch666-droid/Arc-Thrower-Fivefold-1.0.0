@@ -41,3 +41,9 @@
 - 内存模组属**客户端运行时改动**：只在本次游戏会话内生效，退出游戏即恢复原状。
 - 联机表现可能与队友不一致，并存在**反作弊风险**。建议仅在知情固定队环境中使用。
 - 卸载：用管理器禁用本包并重新部署；手动安装需保持 `patch_N` 编号连续，**不要直接删除中间编号的文件**。
+
+### Noncommercial use / 非商业使用
+
+[STARM-NC-1.0](LICENSE) applies only to the author’s original contributions. Free sharing and modifications require attribution. Free public videos and streams may earn platform ad revenue. Other commercial use requires written permission. Anthropic is excluded. Third-party terms remain in effect.
+
+仅限作者原创部分。允许署名后免费转载和修改，免费公开的实况、展示、评测和教程可获得平台广告分成。其他商用须另获书面许可。禁止 Anthropic 使用。第三方内容沿用原授权。
